@@ -57,7 +57,7 @@ A key data validation check confirmed:
 
 **Casual Rentals + Registered Rentals = Total Rentals**
 
-The dataset passed the required data-quality checks before analysis. :contentReference[oaicite:2]{index=2}
+The dataset passed the required data-quality checks before analysis.
 
 # Key Findings
 
@@ -74,7 +74,7 @@ The analysis also identified **9 PM–5 AM** as a low-demand period suitable for
 
 ### Business Meaning
 
-High-demand periods require stronger bike availability, while maintenance activities can be scheduled during lower-demand hours to reduce disruption during peak rental periods. :contentReference[oaicite:3]{index=3}
+High-demand periods require stronger bike availability, while maintenance activities can be scheduled during lower-demand hours to reduce disruption during peak rental periods.
 
 ![Finding 1 — Demand by Hour](visuals/finding-1-demand-by-hour.png.png)
 
@@ -86,7 +86,7 @@ The customer mix also changes across seasons, while registered customers remain 
 
 ### Business Meaning
 
-Higher-demand seasons create opportunities for stronger capacity planning, while lower-demand periods such as Spring provide opportunities for seasonal promotions, particularly for casual customers. :contentReference[oaicite:4]{index=4}
+Higher-demand seasons create opportunities for stronger capacity planning, while lower-demand periods such as Spring provide opportunities for seasonal promotions, particularly for casual customers.
 
 ![Finding 2 — Users by Season](visuals/finding-2-users-by-season.png.png)
 
@@ -98,7 +98,7 @@ Average demand reaches around **334 rentals** in the **30–40°C** temperature 
 
 ### Business Meaning
 
-Temperature can be considered alongside time, season and weather when planning bike availability and operating decisions. :contentReference[oaicite:5]{index=5}
+Temperature can be considered alongside time, season and weather when planning bike availability and operating decisions.
 
 ![Finding 3 — Demand vs Temperature](visuals/finding-3-demand-vs-temperature.png.png)
 
@@ -117,7 +117,7 @@ Registered users remain the dominant customer segment across weather conditions.
 
 ### Business Meaning
 
-Casual customers are more sensitive to unfavorable weather, creating an opportunity for weather-based promotions during favorable conditions, while registered customers remain the core customer segment. :contentReference[oaicite:6]{index=6}
+Casual customers are more sensitive to unfavorable weather, creating an opportunity for weather-based promotions during favorable conditions, while registered customers remain the core customer segment.
 
 ![Finding 4 — User Type by Weather](visuals/finding-4-user-type-weather.png.png)
 
@@ -127,7 +127,7 @@ Registered users account for **81.2%** of total rentals, while casual users acco
 
 ### Business Meaning
 
-Registered customers are the core source of rental activity. This creates opportunities for customer retention and for converting casual users into registered customers. :contentReference[oaicite:7]{index=7}
+Registered customers are the core source of rental activity. This creates opportunities for customer retention and for converting casual users into registered customers.
 
 ![Finding 5 — SQL Proof](visuals/finding-5-sql-proof.png.png)
 
@@ -189,9 +189,9 @@ Maintain retention and loyalty initiatives for registered customers, who account
 
 Introduce membership trials or introductory plans to encourage casual customers to become registered users.
 
-This can help strengthen the recurring customer base and increase registered-user participation. :contentReference[oaicite:9]{index=9}
+This can help strengthen the recurring customer base and increase registered-user participation.
 
-# Project Files data
+# Project Files
 
 
 | File | Description |
@@ -211,4 +211,4 @@ Demand is concentrated around the morning and evening peak periods, while Fall a
 
 Registered users account for **81.2% of total rentals**, making them the core customer segment.
 
-Overall, the project converts bike rental data into practical business insights covering **capacity planning, maintenance scheduling, seasonal planning, weather-based marketing, customer retention and membership conversion**. :contentReference[oaicite:10]{index=10}
+Overall, the project converts bike rental data into practical business insights covering **capacity planning, maintenance scheduling, seasonal planning, weather-based marketing, customer retention and membership conversion**.
