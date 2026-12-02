@@ -145,7 +145,7 @@ The dashboard provides:
 - Customer Analysis: Users by Weather and Rentals by User Type
 - Interactive filters for exploring the data
 
-The dashboard allows the user to explore rental demand patterns and customer behavior through interactive visualizations. :contentReference[oaicite:8]{index=8}
+The dashboard allows the user to explore rental demand patterns and customer behavior through interactive visualizations.
 
 ![Bike Rental Tableau Dashboard](visuals/Bike_Rental_Dashboard.png)
 
@@ -198,10 +198,10 @@ This can help strengthen the recurring customer base and increase registered-use
 |---|---|
 | [Raw Data](data/Bike-Rental-Raw-Data.csv) | Original bike rental dataset |
 | [Cleaned Data](data/Bike-Rental-Cleaned-Data.csv) | Prepared dataset used for analysis |
-| [Final Report](Bike_Rental_Final_Report.pdf) | Complete project report |
-| [Python Analysis](Bike-Rental-Analysis.ipynb) | Python data preparation and analysis |
-| [SQL Analysis](Bike-Rental-Analysis.sql) | SQL business analysis |
-| [Tableau Dashboard](Bike-Rental-Dashboard.twbx) | Interactive Tableau dashboard |
+| [Final Report](reports/Bike_Rental_Final_Report.pdf) | Complete project report |
+| [Python Analysis](notebooks/Bike-Rental-Analysis.ipynb) | Python data preparation and analysis |
+| [SQL Analysis](sql/Bike-Rental-Analysis.sql) | SQL business analysis |
+| [Tableau Dashboard](dashboard/Bike-Rental-Dashboard.twbx) | Interactive Tableau dashboard |
 
 # Conclusion
 
